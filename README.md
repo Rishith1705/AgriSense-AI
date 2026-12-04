@@ -2,6 +2,8 @@
 
 > **Smarter Markets. Safer Harvests. Better Decisions.**
 
+**🌐 Live demo:** <https://agrisense-aii.vercel.app/>
+
 AgriSense AI is a full-stack Next.js web application that helps farmers, FPOs and agri-traders decide **where and when to sell**. It combines mandi (APMC market) prices, weather-driven crop risk, transport economics and AI-written market analysis in one responsive dashboard.
 
 It runs **out of the box in demo mode** with no credentials. Every synthetic value is clearly labelled as demonstration data and is never presented as a live market price. Add API keys to switch each integration to live data.
